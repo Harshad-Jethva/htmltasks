@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tags Study Guide - Complete Reference</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-content">
+            <h1 class="title-animate">📚 HTML Tags Complete Study Guide</h1>
+            <p class="subtitle">Learn HTML Tags with Examples and Live Demonstrations</p>
+            <li><a href="css-guide.html">CSS Guide</a></li>
+        </div>
+    </header>
+
+    <!-- Navigation Sidebar -->
+    <nav class="sidebar">
+        <h3>Navigation</h3>
+        <ul>
+            <li><a href="#semantic">Semantic Tags</a></li>
+            <li><a href="#text">Text Formatting</a></li>
+            <li><a href="#forms">Form Elements</a></li>
+            <li><a href="#media">Media Tags</a></li>
+            <li><a href="#structure">Structure Tags</a></li>
+            
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Semantic Tags Section -->
+        <section id="semantic" class="section-container">
+            <h2 class="section-title">Semantic HTML Tags</h2>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;header&gt;</span> - Header Section</h3>
+                <p class="description">Represents the header/top section of a document or section.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <header class="demo-header">
+                            This is a Header - typically contains navigation and introductory content
+                        </header>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;header class="demo-header"&gt;
+  Header Content
+&lt;/header&gt;
+
+/* CSS */
+.demo-header {
+  background: #3498db;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;nav&gt;</span> - Navigation</h3>
+                <p class="description">Contains navigation links for the document.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <nav class="demo-nav">
+                            <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Services</a>
+                        </nav>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;nav class="demo-nav"&gt;
+  &lt;a href="#"&gt;Home&lt;/a&gt;
+  &lt;a href="#"&gt;About&lt;/a&gt;
+&lt;/nav&gt;
+
+/* CSS */
+.demo-nav {
+  background: #34495e;
+  padding: 10px;
+}
+.demo-nav a {
+  color: white;
+  margin: 0 10px;
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;article&gt;</span> - Article Content</h3>
+                <p class="description">Represents independent content like blog posts or news articles.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <article class="demo-article">
+                            <h4>Article Title</h4>
+                            <p>This is an independent article that can stand alone. Perfect for blog posts!</p>
+                        </article>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;article class="demo-article"&gt;
+  &lt;h4&gt;Title&lt;/h4&gt;
+  &lt;p&gt;Content&lt;/p&gt;
+&lt;/article&gt;
+
+/* CSS */
+.demo-article {
+  background: #ecf0f1;
+  padding: 15px;
+  border-left: 4px solid
+    #3498db;
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;section&gt;</span> - Section</h3>
+                <p class="description">Defines a thematic grouping of content.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <section class="demo-section">
+                            <h4>Section Heading</h4>
+                            <p>Content grouped by theme</p>
+                        </section>
+                    </div>
+                    <code class="code-block">&lt;section&gt;
+  &lt;h4&gt;Heading&lt;/h4&gt;
+  &lt;p&gt;Content&lt;/p&gt;
+&lt;/section&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;aside&gt;</span> - Side Content</h3>
+                <p class="description">Contains side content like sidebars or related information.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <aside class="demo-aside">
+                            <h4>Related Content</h4>
+                            <p>This appears on the side - advertisements, related links, etc.</p>
+                        </aside>
+                    </div>
+                    <code class="code-block">&lt;aside&gt;
+  &lt;h4&gt;Related&lt;/h4&gt;
+  &lt;p&gt;Sidebar Content&lt;/p&gt;
+&lt;/aside&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;footer&gt;</span> - Footer Section</h3>
+                <p class="description">Represents the footer of a document or section.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <footer class="demo-footer">
+                            <p>&copy; 2025 Study Website | Contact: info@example.com</p>
+                        </footer>
+                    </div>
+                    <code class="code-block">&lt;footer&gt;
+  &lt;p&gt;Footer Content&lt;/p&gt;
+&lt;/footer&gt;</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Text Formatting Section -->
+        <section id="text" class="section-container">
+            <h2 class="section-title">Text Formatting Tags</h2>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;strong&gt;</span> - Strong Importance</h3>
+                <p class="description">Indicates strong importance - rendered as bold.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>This is <strong>very important text</strong> that needs emphasis.</p>
+                    </div>
+                    <code class="code-block">&lt;p&gt;This is
+  &lt;strong&gt;very important
+  text&lt;/strong&gt;
+&lt;/p&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;em&gt;</span> - Emphasized Text</h3>
+                <p class="description">Emphasizes text - rendered as italic.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>This text is <em>emphasized</em> for clarity.</p>
+                    </div>
+                    <code class="code-block">&lt;p&gt;This text is
+  &lt;em&gt;emphasized&lt;/em&gt;
+  for clarity.
+&lt;/p&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;mark&gt;</span> - Highlighted Text</h3>
+                <p class="description">Marks or highlights text with yellow background.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>This text is <mark>highlighted for attention</mark>.</p>
+                    </div>
+                    <code class="code-block">&lt;p&gt;This text is
+  &lt;mark&gt;highlighted for
+  attention&lt;/mark&gt;.
+&lt;/p&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;del&gt;</span> - Deleted Text</h3>
+                <p class="description">Shows text that has been deleted/removed.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>Original price: <del>$100</del> Now: $50</p>
+                    </div>
+                    <code class="code-block">&lt;p&gt;Original price:
+  &lt;del&gt;$100&lt;/del&gt;
+  Now: $50
+&lt;/p&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;sub&gt; & &lt;sup&gt;</span> - Subscript & Superscript</h3>
+                <p class="description">For subscript and superscript text.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <div>
+                            <p>Chemical: H<sub>2</sub>O</p>
+                            <p>Math: x<sup>2</sup> + y<sup>2</sup></p>
+                        </div>
+                    </div>
+                    <code class="code-block">H&lt;sub&gt;2&lt;/sub&gt;O
+
+x&lt;sup&gt;2&lt;/sup&gt; +
+y&lt;sup&gt;2&lt;/sup&gt; = r&lt;sup&gt;2&lt;/sup&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;code&gt;</span> - Code Block</h3>
+                <p class="description">Displays code snippets with monospace font.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>Use <code>console.log()</code> to print to console.</p>
+                    </div>
+                    <code class="code-block">Use &lt;code&gt;console.log()
+&lt;/code&gt; to print
+to console.</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;pre&gt;</span> - Preformatted Text</h3>
+                <p class="description">Preserves whitespace and line breaks.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <pre>function greet() {
+  console.log("Hello");
+}</pre>
+                    </div>
+                    <code class="code-block">&lt;pre&gt;
+function greet() {
+  console.log(
+    "Hello"
+  );
+}
+&lt;/pre&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;blockquote&gt;</span> - Block Quotation</h3>
+                <p class="description">Shows a block-level quotation.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <blockquote>
+                            "The only way to do great work is to love what you do." - Steve Jobs
+                        </blockquote>
+                    </div>
+                    <code class="code-block">&lt;blockquote&gt;
+  "The only way to
+  do great work is
+  to love what you
+  do." - Steve Jobs
+&lt;/blockquote&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;abbr&gt;</span> - Abbreviation</h3>
+                <p class="description">Defines an abbreviation with full form on hover.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>The <abbr title="HyperText Markup Language">HTML</abbr> is the foundation of web development.</p>
+                    </div>
+                    <code class="code-block">&lt;abbr title="HyperText
+Markup Language"&gt;
+  HTML
+&lt;/abbr&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;address&gt;</span> - Address</h3>
+                <p class="description">Contact information for author or organization.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <address>
+                            Contact: info@example.com<br>
+                            123 Web Street, HTML City
+                        </address>
+                    </div>
+                    <code class="code-block">&lt;address&gt;
+  Contact:
+  info@example.com&lt;br&gt;
+  123 Web Street
+&lt;/address&gt;</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Form Elements Section -->
+        <section id="forms" class="section-container">
+            <h2 class="section-title">Form & Input Tags</h2>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;form&gt;</span> - Form Container</h3>
+                <p class="description">Container for input elements and form data.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <form class="demo-form" onsubmit="return false;">
+                            <div class="form-group">
+                                <label for="demo-name">Name:</label>
+                                <input type="text" id="demo-name" placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="demo-email">Email:</label>
+                                <input type="email" id="demo-email" placeholder="Enter your email">
+                            </div>
+                            <button type="submit" class="btn-submit">Submit</button>
+                        </form>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;form class="demo-form"&gt;
+  &lt;label&gt;Name:&lt;/label&gt;
+  &lt;input type="text"&gt;
+  &lt;label&gt;Email:&lt;/label&gt;
+  &lt;input type="email"&gt;
+  &lt;button type="submit"&gt;
+    Submit
+  &lt;/button&gt;
+&lt;/form&gt;
+
+/* CSS */
+.demo-form {
+  display: flex;
+  flex-direction:
+    column;
+  gap: 10px;
+}
+.demo-form input {
+  padding: 8px;
+  border: 1px solid
+    #ddd;
+  border-radius: 4px;
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;input&gt;</span> - Input Fields</h3>
+                <p class="description">Various input types for user data entry.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <div class="input-demo">
+                            <div class="demo-input-row">
+                                <label>Text:</label>
+                                <input type="text" placeholder="Text input">
+                            </div>
+                            <div class="demo-input-row">
+                                <label>Email:</label>
+                                <input type="email" placeholder="Email">
+                            </div>
+                            <div class="demo-input-row">
+                                <label>Date:</label>
+                                <input type="date">
+                            </div>
+                        </div>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;input type="text"
+  placeholder="Name"&gt;
+&lt;input type="email"
+  placeholder="Email"&gt;
+&lt;input type="date"&gt;
+&lt;input type="color"&gt;
+&lt;input type="range"&gt;
+
+/* CSS */
+input {
+  padding: 8px;
+  border: 1px solid
+    #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+input:focus {
+  border-color:
+    #3498db;
+  outline: none;
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;select&gt; & &lt;option&gt;</span> - Dropdown</h3>
+                <p class="description">Creates a dropdown selection list.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <select class="demo-select">
+                            <option>Choose a language</option>
+                            <option>HTML</option>
+                            <option>CSS</option>
+                            <option>JavaScript</option>
+                            <option>Python</option>
+                        </select>
+                    </div>
+                    <code class="code-block">&lt;select&gt;
+  &lt;option&gt;Choose
+  &lt;/option&gt;
+  &lt;option&gt;HTML
+  &lt;/option&gt;
+  &lt;option&gt;CSS
+  &lt;/option&gt;
+&lt;/select&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;textarea&gt;</span> - Multi-line Text</h3>
+                <p class="description">Large text input for multiple lines.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <textarea class="demo-textarea" placeholder="Type your message here..." rows="4"></textarea>
+                    </div>
+                    <code class="code-block">&lt;textarea
+  placeholder="Message"
+  rows="4"
+  cols="30"&gt;
+&lt;/textarea&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;button&gt;</span> - Button</h3>
+                <p class="description">Clickable button for actions.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <button class="demo-button" onclick="alert('Button Clicked!')">Click Me</button>
+                        <button class="demo-button demo-button-secondary">Secondary</button>
+                        <button class="demo-button demo-button-danger">Delete</button>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;button class="demo-button"&gt;
+  Click Me
+&lt;/button&gt;
+
+/* CSS */
+.demo-button {
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.demo-button:hover {
+  background: #2980b9;
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;label&gt;</span> - Form Label</h3>
+                <p class="description">Labels for form inputs.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <div class="demo-checkbox">
+                            <input type="checkbox" id="demo-cb">
+                            <label for="demo-cb">I agree to terms</label>
+                        </div>
+                        <div class="demo-radio">
+                            <input type="radio" name="gender" id="demo-male">
+                            <label for="demo-male">Male</label>
+                            <input type="radio" name="gender" id="demo-female">
+                            <label for="demo-female">Female</label>
+                        </div>
+                    </div>
+                    <code class="code-block">&lt;label for="id"&gt;
+  Label Text
+&lt;/label&gt;
+
+&lt;input id="id" type="..."&gt;</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Media Tags Section -->
+        <section id="media" class="section-container">
+            <h2 class="section-title">Media & Embedded Content</h2>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;img&gt;</span> - Image</h3>
+                <p class="description">Embeds an image in the webpage.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='150'%3E%3Crect fill='%233498db' width='200' height='150'/%3E%3Ctext x='50%' y='50%' text-anchor='middle' dy='.3em' fill='white' font-size='18'%3ESample Image%3C/text%3E%3C/svg%3E"
+                            alt="Sample Image" class="demo-image">
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;img src="image.jpg"
+  alt="Description"
+  width="200"
+  height="150"
+  class="demo-image"&gt;
+
+/* CSS */
+.demo-image {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px
+    8px
+    rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.demo-image:
+  hover {
+  transform:
+    scale(1.05);
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;video&gt;</span> - Video</h3>
+                <p class="description">Embeds video content with controls.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <div class="demo-video">
+                            <p style="text-align: center; padding: 40px;">🎬 Video embed</p>
+                        </div>
+                    </div>
+                    <code class="code-block">&lt;video width="300"
+  height="200"
+  controls&gt;
+  &lt;source
+    src="video.mp4"
+    type="video/mp4"&gt;
+&lt;/video&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;audio&gt;</span> - Audio</h3>
+                <p class="description">Embeds audio content with controls.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <div class="demo-audio">
+                            <p style="text-align: center; padding: 30px;">🎵 Audio player</p>
+                        </div>
+                    </div>
+                    <code class="code-block">&lt;audio controls&gt;
+  &lt;source
+    src="audio.mp3"
+    type="audio/mpeg"&gt;
+  Your browser
+  doesn't support
+&lt;/audio&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;iframe&gt;</span> - Embedded Frame</h3>
+                <p class="description">Embeds another webpage or external content.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <div class="demo-iframe">
+                            <p style="text-align: center; padding: 40px;">📺 Embedded Content</p>
+                        </div>
+                    </div>
+                    <code class="code-block">&lt;iframe
+  src="page.html"
+  width="300"
+  height="200"
+  title="Embedded"
+  frameborder="0"&gt;
+&lt;/iframe&gt;</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Structure Tags Section -->
+        <section id="structure" class="section-container">
+            <h2 class="section-title">Structural & List Tags</h2>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;div&gt;</span> - Division/Container</h3>
+                <p class="description">Generic container for grouping content.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <div style="background: #3498db; color: white; padding: 20px; border-radius: 5px; text-align: center;">
+                            This is a div container
+                        </div>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;div class="container"&gt;
+  &lt;h2&gt;Content&lt;/h2&gt;
+  &lt;p&gt;Text here&lt;/p&gt;
+&lt;/div&gt;
+
+/* CSS */
+.container {
+  background: #3498db;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+  box-shadow: 0 2px
+    8px
+    rgba(0,0,0,0.1);
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;span&gt;</span> - Inline Container</h3>
+                <p class="description">Inline container for styling text portions.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>This is <span style="color: #e74c3c; font-weight: bold;">highlighted</span> text.</p>
+                    </div>
+                    <code class="code-block">&lt;p&gt;This is
+  &lt;span style=
+    "color: red;"&gt;
+    highlighted
+  &lt;/span&gt;
+  text.
+&lt;/p&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;ul&gt; &lt;li&gt;</span> - Unordered List</h3>
+                <p class="description">Creates an unordered (bulleted) list.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <ul style="margin: 0; padding-left: 20px;">
+                            <li>First item</li>
+                            <li>Second item</li>
+                            <li>Third item</li>
+                        </ul>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;ul class="demo-list"&gt;
+  &lt;li&gt;First item&lt;/li&gt;
+  &lt;li&gt;Second item&lt;/li&gt;
+  &lt;li&gt;Third item&lt;/li&gt;
+&lt;/ul&gt;
+
+/* CSS */
+.demo-list {
+  list-style-type:
+    disc;
+  margin: 10px 0;
+  padding-left: 20px;
+}
+.demo-list li {
+  margin: 5px 0;
+  line-height: 1.6;
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;ol&gt; &lt;li&gt;</span> - Ordered List</h3>
+                <p class="description">Creates an ordered (numbered) list.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <ol style="margin: 0;">
+                            <li>First step</li>
+                            <li>Second step</li>
+                            <li>Third step</li>
+                        </ol>
+                    </div>
+                    <code class="code-block">&lt;ol&gt;
+  &lt;li&gt;First&lt;/li&gt;
+  &lt;li&gt;Second&lt;/li&gt;
+  &lt;li&gt;Third&lt;/li&gt;
+&lt;/ol&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;table&gt;</span> - Data Table</h3>
+                <p class="description">Creates a structured data table.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <tr style="background: #34495e; color: white;">
+                                <th style="border: 1px solid #ddd; padding: 8px;">Name</th>
+                                <th style="border: 1px solid #ddd; padding: 8px;">Age</th>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #ddd; padding: 8px;">John</td>
+                                <td style="border: 1px solid #ddd; padding: 8px;">25</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #ddd; padding: 8px;">Jane</td>
+                                <td style="border: 1px solid #ddd; padding: 8px;">28</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <code class="code-block">/* HTML */
+&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+
+/* CSS */
+table {
+  border-collapse:
+    collapse;
+}
+th {
+  background: #34495e;
+  color: white;
+}
+td, th {
+  border: 1px solid
+    #ddd;
+  padding: 8px;
+}</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;hr&gt;</span> - Horizontal Rule</h3>
+                <p class="description">Creates a horizontal line separator.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>Content above</p>
+                        <hr style="border: 2px solid #3498db; margin: 20px 0;">
+                        <p>Content below</p>
+                    </div>
+                    <code class="code-block">&lt;p&gt;Content&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;More content&lt;/p&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;br&gt;</span> - Line Break</h3>
+                <p class="description">Inserts a single line break.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <p>Line one<br>Line two<br>Line three</p>
+                    </div>
+                    <code class="code-block">&lt;p&gt;
+  Line one&lt;br&gt;
+  Line two&lt;br&gt;
+  Line three
+&lt;/p&gt;</code>
+                </div>
+            </article>
+
+            <article class="tag-card fade-in">
+                <h3><span class="tag-name">&lt;a&gt;</span> - Hyperlink</h3>
+                <p class="description">Creates clickable links to other pages.</p>
+                <div class="code-example-wrapper">
+                    <div class="example-box">
+                        <a href="#" style="color: #3498db; text-decoration: none; font-weight: bold;">Visit Link →</a>
+                    </div>
+                    <code class="code-block">&lt;a href="https://
+  example.com"
+  target="_blank"
+  title="Visit"&gt;
+  Visit Link
+&lt;/a&gt;</code>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2025 HTML Study Guide | Created for Learning Purposes</p>
+            <p>Master HTML tags with examples and animations</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.tag-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+
+</html>

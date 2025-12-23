@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Complete Study Guide - All Properties & Concepts</title>
+    <link rel="stylesheet" href="css-style.css">
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header class="main-header-css">
+        <div class="header-content">
+            <h1 class="title-animate">🎨 CSS Complete Study Guide</h1>
+            <p class="subtitle">Master CSS Properties, Layouts & Advanced Techniques</p>
+            <li><a href="tag.html">Tag Of HTML</a></li>
+        </div>
+    </header>
+
+    <!-- Navigation Sidebar -->
+    <nav class="sidebar-css">
+        <h3>Navigation</h3>
+        <ul>
+            <li><a href="#basic">Basic Styles</a></li>
+            <li><a href="#box-model">Box Model</a></li>
+            <li><a href="#layout">Layouts</a></li>
+            <li><a href="#advanced">Advanced Styles</a></li>
+            <li><a href="#effects">Effects & Animation</a></li>
+            <li><a href="#components">Components</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content-css">
+
+        <!-- Basic CSS Styles Section -->
+        <section id="basic" class="section-container-css">
+            <h2 class="section-title-css">Basic CSS Styles</h2>
+
+            <!-- Background & Color -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">background & background-color</span></h3>
+                <p class="description">Sets the background color or image of an element.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-bg-color">This element has a solid background color</div>
+                        <div class="demo-bg-gradient">This element has a gradient background</div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-bg-color"&gt;
+  Solid Color
+&lt;/div&gt;
+
+/* CSS */
+.demo-bg-color {
+  background-color:
+    #3498db;
+  color: white;
+  padding: 20px;
+}
+.demo-bg-gradient {
+  background:
+    linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2);
+}</code>
+                </div>
+            </article>
+
+            <!-- Color (Text Color) -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">color (Text Color)</span></h3>
+                <p class="description">Sets the text/foreground color of an element.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <p class="demo-color-red">Red text color</p>
+                        <p class="demo-color-blue">Blue text color</p>
+                        <p class="demo-color-green">Green text color</p>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;p class="demo-color-red"&gt;
+  Red text
+&lt;/p&gt;
+&lt;p class="demo-color-blue"&gt;
+  Blue text
+&lt;/p&gt;
+
+/* CSS */
+.demo-color-red {
+  color: #e74c3c;
+  font-weight: bold;
+}
+.demo-color-blue {
+  color: #3498db;
+  font-weight: bold;
+}
+.demo-color-green {
+  color: #2ecc71;
+  font-weight: bold;
+}</code>
+                </div>
+            </article>
+
+            <!-- Font Properties -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">font-size, font-weight, font-style, font-family</span></h3>
+                <p class="description">Controls typography and font appearance.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <p class="demo-font-size">Large font size (32px)</p>
+                        <p class="demo-font-weight">Bold font weight (700)</p>
+                        <p class="demo-font-style">Italic font style</p>
+                        <p class="demo-font-family">Custom font family (Georgia, serif)</p>
+                    </div>
+                    <code class="code-block-css">font-size: 32px;
+font-weight: 700;
+font-style: italic;
+font-family: 'Georgia',
+  serif;</code>
+                </div>
+            </article>
+
+            <!-- Width & Height -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">width & height</span></h3>
+                <p class="description">Sets the width and height of an element.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-width-height">200px × 150px</div>
+                        <div class="demo-width-height-2">100% × 100px</div>
+                    </div>
+                    <code class="code-block-css">width: 200px;
+height: 150px;
+width: 100%;
+height: 100px;</code>
+                </div>
+            </article>
+
+            <!-- Padding & Margin -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">padding & margin</span></h3>
+                <p class="description">padding = space inside; margin = space outside.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-padding">Padding: 20px (inside space)</div>
+                        <div class="demo-margin">Margin: 20px (outside space)</div>
+                    </div>
+                    <code class="code-block-css">padding: 20px;
+padding: 10px 20px
+  10px 20px;
+margin: 20px;
+margin: 10px 20px;</code>
+                </div>
+            </article>
+
+            <!-- Border -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">border & border-radius</span></h3>
+                <p class="description">Creates borders and rounded corners.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-border">Solid border</div>
+                        <div class="demo-border-dashed">Dashed border</div>
+                        <div class="demo-border-radius">Rounded corners</div>
+                    </div>
+                    <code class="code-block-css">border: 2px solid #3498db;
+border: 3px dashed
+  #e74c3c;
+border-radius: 10px;
+border-radius: 50%;
+/* Circle */</code>
+                </div>
+            </article>
+
+            <!-- Background Size & Position -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">background-size & background-position</span></h3>
+                <p class="description">Controls background image size and positioning.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-bg-size">Cover (scales to fill)</div>
+                        <div class="demo-bg-position">Custom position (right bottom)</div>
+                    </div>
+                    <code class="code-block-css">background-size: cover;
+background-size: contain;
+background-position:
+  center;
+background-position:
+  right bottom;</code>
+                </div>
+            </article>
+
+            <!-- Box Shadow -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">box-shadow</span></h3>
+                <p class="description">Adds shadow effects to elements.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-shadow-subtle">Subtle shadow</div>
+                        <div class="demo-shadow-deep">Deep shadow</div>
+                        <div class="demo-shadow-colored">Colored shadow</div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-shadow
+  -subtle"&gt;
+  Subtle shadow
+&lt;/div&gt;
+&lt;div class="demo-shadow
+  -deep"&gt;
+  Deep shadow
+&lt;/div&gt;
+
+/* CSS */
+.demo-shadow-subtle {
+  box-shadow: 0 2px 5px
+    rgba(0,0,0,0.1);
+}
+.demo-shadow-deep {
+  box-shadow: 0 8px 16px
+    rgba(0,0,0,0.3);
+}
+.demo-shadow-colored {
+  box-shadow: 0 0 20px
+    rgba(52,152,219,0.5);
+}</code>
+                </div>
+            </article>
+
+            <!-- Text Align -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">text-align</span></h3>
+                <p class="description">Aligns text horizontally within container.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <p class="demo-text-left">Text aligned to left</p>
+                        <p class="demo-text-center">Text aligned to center</p>
+                        <p class="demo-text-right">Text aligned to right</p>
+                        <p class="demo-text-justify">Text aligned justify with more content to show justification effect
+                            properly</p>
+                    </div>
+                    <code class="code-block-css">text-align: left;
+text-align: center;
+text-align: right;
+text-align: justify;</code>
+                </div>
+            </article>
+
+            <!-- Display -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">display</span></h3>
+                <p class="description">Controls how element is rendered (block, inline, flex, grid, etc).</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <span class="demo-display-inline">Inline 1</span>
+                        <span class="demo-display-inline">Inline 2</span>
+                        <div class="demo-display-block">Block (takes full width)</div>
+                        <span class="demo-display-inline-block">Inline-Block 1</span>
+                        <span class="demo-display-inline-block">Inline-Block 2</span>
+                    </div>
+                    <code class="code-block-css">display: block;
+display: inline;
+display:
+  inline-block;
+display: flex;
+display: grid;
+display: none;</code>
+                </div>
+            </article>
+
+            <!-- Position -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">position</span></h3>
+                <p class="description">Controls element positioning (static, relative, absolute, fixed, sticky).</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css position-demo">
+                        <div class="demo-position-static">Static (default)</div>
+                        <div class="demo-position-relative">Relative (offset 10px)</div>
+                        <div class="demo-position-absolute">Absolute (positioned)</div>
+                    </div>
+                    <code class="code-block-css">position: static;
+position: relative;
+  top: 10px; left: 10px;
+position: absolute;
+  top: 20px; right: 20px;
+position: fixed;
+  top: 0; right: 0;
+position: sticky;
+  top: 0;</code>
+                </div>
+            </article>
+
+            <!-- Background Repeat -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">background-repeat</span></h3>
+                <p class="description">Controls how background image repeats.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-bg-repeat">Repeat (default)</div>
+                        <div class="demo-bg-no-repeat">No repeat</div>
+                        <div class="demo-bg-repeat-x">Repeat-x (horizontal)</div>
+                    </div>
+                    <code class="code-block-css">background-repeat:
+  repeat;
+background-repeat:
+  no-repeat;
+background-repeat:
+  repeat-x;
+background-repeat:
+  repeat-y;</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Box Model Section -->
+        <section id="box-model" class="section-container-css">
+            <h2 class="section-title-css">CSS Box Model</h2>
+
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Box Model Concept</span></h3>
+                <p class="description">Content → Padding → Border → Margin</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-box-model">
+                            <div class="box-model-content">Content (200×100)</div>
+                        </div>
+                    </div>
+                    <code class="code-block-css">/* Full Box Model */
+width: 200px;
+height: 100px;
+padding: 20px;
+border: 2px solid
+  #3498db;
+margin: 20px;
+box-sizing: border-box;</code>
+                </div>
+            </article>
+
+            <article class="card-css fade-in">
+                <h3><span class="property-name">box-sizing Property</span></h3>
+                <p class="description">Controls how element width/height is calculated.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-box-content">Content-box (default): adds padding to width</div>
+                        <div class="demo-box-border">Border-box: padding included in width</div>
+                    </div>
+                    <code class="code-block-css">box-sizing:
+  content-box;
+  /* Default */
+box-sizing:
+  border-box;</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Layout Section -->
+        <section id="layout" class="section-container-css">
+            <h2 class="section-title-css">CSS Layouts</h2>
+
+            <!-- Flexbox -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">CSS Flexbox</span></h3>
+                <p class="description">One-dimensional layout with flexible containers.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-flexbox">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item">Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                        </div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-flexbox"&gt;
+  &lt;div class="flex-item"&gt;
+    Item 1
+  &lt;/div&gt;
+  &lt;div class="flex-item"&gt;
+    Item 2
+  &lt;/div&gt;
+&lt;/div&gt;
+
+/* CSS */
+.demo-flexbox {
+  display: flex;
+  gap: 20px;
+}
+.flex-item {
+  flex: 1;
+  background:
+    #3498db;
+  padding: 20px;
+}</code>
+                </div>
+            </article>
+
+            <!-- Grid -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">CSS Grid View</span></h3>
+                <p class="description">Two-dimensional layout system.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-grid">
+                            <div class="grid-item">1</div>
+                            <div class="grid-item">2</div>
+                            <div class="grid-item">3</div>
+                            <div class="grid-item">4</div>
+                            <div class="grid-item">5</div>
+                            <div class="grid-item">6</div>
+                        </div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-grid"&gt;
+  &lt;div class="grid-item"&gt;
+    1
+  &lt;/div&gt;
+  &lt;div class="grid-item"&gt;
+    2
+  &lt;/div&gt;
+&lt;/div&gt;
+
+/* CSS */
+.demo-grid {
+  display: grid;
+  grid-template-columns:
+    1fr 1fr 1fr;
+  gap: 15px;
+}
+.grid-item {
+  background:
+    #3498db;
+  padding: 20px;
+  text-align: center;
+}</code>
+                </div>
+            </article>
+
+            <!-- Website Layout -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Website Layout & Skeleton</span></h3>
+                <p class="description">Complete page layout structure.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css layout-demo">
+                        <div class="layout-header">Header</div>
+                        <div class="layout-body">
+                            <div class="layout-sidebar">Sidebar</div>
+                            <div class="layout-content">Main Content</div>
+                        </div>
+                        <div class="layout-footer">Footer</div>
+                    </div>
+                    <code class="code-block-css">/* Header, Sidebar,
+   Content, Footer */
+display: grid;
+grid-template-areas:
+  "header header"
+  "sidebar content"
+  "footer footer";</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Advanced Styles Section -->
+        <section id="advanced" class="section-container-css">
+            <h2 class="section-title-css">Advanced CSS Styles</h2>
+
+            <!-- Transform -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">transform</span></h3>
+                <p class="description">Applies 2D or 3D transformations.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-transform-translate">Translate</div>
+                        <div class="demo-transform-rotate">Rotate</div>
+                        <div class="demo-transform-scale">Scale</div>
+                        <div class="demo-transform-skew">Skew</div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-transform
+  -translate"&gt;
+  Translate
+&lt;/div&gt;
+
+/* CSS */
+.demo-transform-translate {
+  transform:
+    translate(20px, 10px);
+}
+.demo-transform-rotate {
+  transform:
+    rotate(45deg);
+}
+.demo-transform-scale {
+  transform: scale(1.5);
+}
+.demo-transform-skew {
+  transform:
+    skew(10deg, 20deg);
+}</code>
+                </div>
+            </article>
+
+            <!-- Transition -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">transition</span></h3>
+                <p class="description">Smooth animation between property changes.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-transition">Hover me for smooth transition</div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-transition"&gt;
+  Hover me
+&lt;/div&gt;
+
+/* CSS */
+.demo-transition {
+  background: #3498db;
+  color: white;
+  padding: 20px;
+  transition:
+    all 0.3s ease;
+}
+.demo-transition:
+  hover {
+  background:
+    #2980b9;
+  transform:
+    scale(1.05);
+}</code>
+                </div>
+            </article>
+
+            <!-- Animation & Keyframes -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">@keyframes (Animation)</span></h3>
+                <p class="description">Define multi-step animations with @keyframes.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-animation-bounce">Bounce Animation</div>
+                        <div class="demo-animation-pulse">Pulse Animation</div>
+                        <div class="demo-animation-slide">Slide Animation</div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-animation
+  -bounce"&gt;
+  Bounce
+&lt;/div&gt;
+
+/* CSS */
+@keyframes bounce {
+  0%, 100% {
+    transform:
+      translateY(0);
+  }
+  50% {
+    transform:
+      translateY(-20px);
+  }
+}
+.demo-animation-bounce {
+  animation: bounce 1s
+    infinite;
+}</code>
+                </div>
+            </article>
+
+            <!-- Media Query -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">@media Query (Responsive)</span></h3>
+                <p class="description">Responsive design with max-width and min-width.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-responsive">Resize browser to see changes</div>
+                    </div>
+                    <code class="code-block-css">@media
+  (max-width: 768px) {
+  .container {
+    width: 100%;
+  }
+}
+@media
+  (min-width: 1024px) {
+  .container {
+    width: 1200px;
+  }
+}</code>
+                </div>
+            </article>
+
+            <!-- Opacity -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">opacity</span></h3>
+                <p class="description">Controls transparency (0 = transparent, 1 = opaque).</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-opacity-25">Opacity 0.25</div>
+                        <div class="demo-opacity-50">Opacity 0.5</div>
+                        <div class="demo-opacity-75">Opacity 0.75</div>
+                        <div class="demo-opacity-100">Opacity 1 (full)</div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-opacity-25"&gt;
+  Text
+&lt;/div&gt;
+&lt;div class="demo-opacity-50"&gt;
+  Text
+&lt;/div&gt;
+
+/* CSS */
+.demo-opacity-25 {
+  opacity: 0.25;
+}
+.demo-opacity-50 {
+  opacity: 0.5;
+}
+.demo-opacity-75 {
+  opacity: 0.75;
+}
+.demo-opacity-100 {
+  opacity: 1;
+}</code>
+                </div>
+            </article>
+
+            <!-- Filter -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">filter</span></h3>
+                <p class="description">Applies graphical effects (blur, brightness, etc).</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-filter-blur">Blur Filter</div>
+                        <div class="demo-filter-brightness">Brightness 150%</div>
+                        <div class="demo-filter-grayscale">Grayscale 100%</div>
+                        <div class="demo-filter-invert">Invert Colors</div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="demo-filter
+  -blur"&gt;
+  Blur Filter
+&lt;/div&gt;
+
+/* CSS */
+.demo-filter-blur {
+  filter: blur(5px);
+}
+.demo-filter-brightness {
+  filter:
+    brightness(1.5);
+}
+.demo-filter-grayscale {
+  filter:
+    grayscale(100%);
+}
+.demo-filter-invert {
+  filter: invert(100%);
+}</code>
+                </div>
+            </article>
+
+            <!-- Flexbox Properties -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">justify-content & align-items</span></h3>
+                <p class="description">Align items in flex containers.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-flex-justify">
+                            <div class="flex-box">Box 1</div>
+                            <div class="flex-box">Box 2</div>
+                            <div class="flex-box">Box 3</div>
+                        </div>
+                    </div>
+                    <code class="code-block-css">justify-content:
+  center;
+  /* Horizontal */
+justify-content:
+  space-between;
+align-items: center;
+  /* Vertical */
+align-items: flex-start;
+align-items: flex-end;</code>
+                </div>
+            </article>
+
+            <!-- Pseudo Classes -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Pseudo-class</span></h3>
+                <p class="description">Style elements in specific states.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <a href="#" class="demo-pseudo-hover">Hover me</a>
+                        <a href="#" class="demo-pseudo-visited">Visited Link</a>
+                        <input type="text" placeholder="Focus me" class="demo-pseudo-focus">
+                        <p class="demo-pseudo-first">First paragraph</p>
+                        <p>Second paragraph</p>
+                    </div>
+                    <code class="code-block-css">a:hover {
+  color: red;
+}
+a:visited {
+  color: purple;
+}
+input:focus {
+  border: 2px solid
+    blue;
+}
+p:first-child {
+  font-weight: bold;
+}
+li:nth-child(2n) {
+  background: #f0f0f0;
+}</code>
+                </div>
+            </article>
+
+            <!-- Pseudo Elements -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Pseudo-element</span></h3>
+                <p class="description">Style specific parts of elements.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <p class="demo-pseudo-before">Before pseudo-element adds content</p>
+                        <p class="demo-pseudo-after">After pseudo-element adds content</p>
+                        <p class="demo-pseudo-first-line">First line is styled differently. Second line has normal
+                            styling.
+                        </p>
+                        <p class="demo-pseudo-first-letter">Drop cap effect on first letter</p>
+                    </div>
+                    <code class="code-block-css">p::before {
+  content: "➤ ";
+}
+p::after {
+  content: " ◀";
+}
+p::first-line {
+  font-weight: bold;
+}
+p::first-letter {
+  font-size: 2em;
+}
+p::selection {
+  background: yellow;
+}</code>
+                </div>
+            </article>
+
+            <!-- Z-Index & Stacking -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">z-index</span></h3>
+                <p class="description">Controls stacking order of elements.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css z-index-demo">
+                        <div class="demo-z-index-1">Z-Index: 1</div>
+                        <div class="demo-z-index-3">Z-Index: 3</div>
+                        <div class="demo-z-index-2">Z-Index: 2</div>
+                    </div>
+                    <code class="code-block-css">z-index: 1;
+z-index: 2;
+z-index: 10;
+z-index: -1;
+/* Behind */</code>
+                </div>
+            </article>
+
+            <!-- Text Properties -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">text-indent & white-space</span></h3>
+                <p class="description">Control text indentation and spacing.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <p class="demo-text-indent">This paragraph has an indented first line for visual effect.</p>
+                        <pre class="demo-white-space">Multiple   spaces   preserved
+Line breaks preserved
+Wrapping disabled</pre>
+                    </div>
+                    <code class="code-block-css">text-indent: 50px;
+white-space: normal;
+  /* Default */
+white-space: nowrap;
+  /* No wrapping */
+white-space: pre;
+  /* Preserve */</code>
+                </div>
+            </article>
+
+            <!-- Overflow -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">overflow</span></h3>
+                <p class="description">Control content overflow behavior.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="demo-overflow-hidden">Content that is hidden when overflows</div>
+                        <div class="demo-overflow-scroll">Content with scrollbars enabled for overflow. You can scroll
+                            to
+                            see more content here.</div>
+                        <div class="demo-overflow-auto">Content with auto scrollbars. You can scroll to see more
+                            content.
+                        </div>
+                    </div>
+                    <code class="code-block-css">overflow: hidden;
+  /* Hide overflow */
+overflow: scroll;
+  /* Always show */
+overflow: auto;
+  /* If needed */
+overflow: visible;
+  /* Default */</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Effects & Animation Section -->
+        <section id="effects" class="section-container-css">
+            <h2 class="section-title-css">Effects & Animations</h2>
+
+            <!-- CSS Loader -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">CSS Loader / Spinner</span></h3>
+                <p class="description">Loading animation without images.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="loader-spinner"></div>
+                        <div class="loader-dot"></div>
+                    </div>
+                    <code class="code-block-css">@keyframes spin {
+  from {
+    transform:
+      rotate(0deg);
+  }
+  to {
+    transform:
+      rotate(360deg);
+  }
+}
+.loader {
+  animation: spin
+    1s linear infinite;
+}</code>
+                </div>
+            </article>
+
+            <!-- CSS Pagination -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">CSS Pagination</span></h3>
+                <p class="description">Styled pagination controls.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="pagination">
+                            <a href="#" class="pagination-prev">« Previous</a>
+                            <a href="#" class="pagination-num">1</a>
+                            <a href="#" class="pagination-num active">2</a>
+                            <a href="#" class="pagination-num">3</a>
+                            <a href="#" class="pagination-next">Next »</a>
+                        </div>
+                    </div>
+                    <code class="code-block-css">.pagination a {
+  padding: 8px 12px;
+  border: 1px solid
+    #ddd;
+  margin: 2px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition:
+    all 0.3s;
+}</code>
+                </div>
+            </article>
+
+            <!-- CSS Card -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Card Creation</span></h3>
+                <p class="description">Beautiful card component design.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css card-demo">
+                        <div class="card">
+                            <div class="card-header">Card Title</div>
+                            <div class="card-body">
+                                <p>This is a beautiful card component with proper styling, shadow, and hover effects.
+                                </p>
+                            </div>
+                            <div class="card-footer"><button class="card-btn">Learn More</button></div>
+                        </div>
+                    </div>
+                    <code class="code-block-css">.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px
+    10px
+    rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition:
+    transform 0.3s;
+}
+.card:hover {
+  transform:
+    translateY(-5px);
+}</code>
+                </div>
+            </article>
+
+            <!-- CSS Dropdown Menu -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Dropdown Menu (CSS Only)</span></h3>
+                <p class="description">Pure CSS dropdown without JavaScript.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="dropdown">
+                            <button class="dropdown-btn">Menu ▼</button>
+                            <div class="dropdown-content">
+                                <a href="#">Option 1</a>
+                                <a href="#">Option 2</a>
+                                <a href="#">Option 3</a>
+                                <a href="#">Option 4</a>
+                            </div>
+                        </div>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;div class="dropdown"&gt;
+  &lt;button class="
+    dropdown-btn"&gt;
+    Menu
+  &lt;/button&gt;
+  &lt;div class="
+    dropdown-content"&gt;
+    &lt;a href="#"&gt;
+      Option 1
+    &lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+/* CSS */
+.dropdown-content {
+  display: none;
+  position:
+    absolute;
+}
+.dropdown:
+  hover
+  .dropdown-content {
+  display: block;
+}</code>
+                </div>
+            </article>
+
+            <!-- CSS Container Queries -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">CSS Container & Media Container</span></h3>
+                <p class="description">Responsive containers and grid systems.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <div class="container-demo">
+                            <div class="container-box">Container Box 1</div>
+                            <div class="container-box">Container Box 2</div>
+                            <div class="container-box">Container Box 3</div>
+                        </div>
+                    </div>
+                    <code class="code-block-css">.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+@supports
+  (display: grid) {
+  .container-grid {
+    display: grid;
+  }
+}</code>
+                </div>
+            </article>
+
+            <!-- CSS List Styles -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">CSS List Styling</span></h3>
+                <p class="description">Customize list appearance.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <ul class="demo-list-styled">
+                            <li>Custom bullet list item 1</li>
+                            <li>Custom bullet list item 2</li>
+                            <li>Custom bullet list item 3</li>
+                        </ul>
+                        <ol class="demo-list-styled-ol">
+                            <li>Custom numbered list item 1</li>
+                            <li>Custom numbered list item 2</li>
+                            <li>Custom numbered list item 3</li>
+                        </ol>
+                    </div>
+                    <code class="code-block-css">list-style-type:
+  disc | circle |
+  square;
+list-style-type:
+  decimal |
+  lower-alpha;
+list-style-position:
+  inside | outside;
+list-style-image:
+  url('image.png');</code>
+                </div>
+            </article>
+        </section>
+
+        <!-- Components Section -->
+        <section id="components" class="section-container-css">
+            <h2 class="section-title-css">Complete Components</h2>
+
+            <!-- Product Card -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Product/Portfolio Card</span></h3>
+                <p class="description">Professional product showcase card.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css component-demo">
+                        <div class="product-card">
+                            <div class="product-image">🎯 Portfolio Item</div>
+                            <div class="product-info">
+                                <h4>Amazing Project</h4>
+                                <p class="product-price">$29.99</p>
+                                <button class="product-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    <code class="code-block-css">.product-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow:
+    0 2px 10px
+    rgba(0,0,0,0.1);
+  transition:
+    transform 0.3s;
+}
+.product-card:
+  hover {
+  transform:
+    translateY(-5px);
+}</code>
+                </div>
+            </article>
+
+            <!-- Button Styles -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Button Styles Collection</span></h3>
+                <p class="description">Various button designs and states.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <button class="btn-primary">Primary Button</button>
+                        <button class="btn-secondary">Secondary Button</button>
+                        <button class="btn-success">Success Button</button>
+                        <button class="btn-danger">Danger Button</button>
+                        <button class="btn-outline">Outline Button</button>
+                        <button class="btn-rounded">Rounded Button</button>
+                    </div>
+                    <code class="code-block-css">.btn-primary {
+  background:
+    #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition:
+    all 0.3s;
+}
+.btn-primary:
+  hover {
+  background:
+    #2980b9;
+}</code>
+                </div>
+            </article>
+
+            <!-- Gradient Text -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Text with Gradient</span></h3>
+                <p class="description">Gradient color applied to text.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css">
+                        <h3 class="gradient-text-blue">Gradient Blue Text</h3>
+                        <h3 class="gradient-text-rainbow">Rainbow Gradient Text</h3>
+                        <h3 class="gradient-text-purple">Purple Gradient Text</h3>
+                    </div>
+                    <code class="code-block-css">background:
+  linear-gradient(
+  135deg,
+  #667eea,
+  #764ba2);
+-webkit-background-clip:
+  text;
+-webkit-text-fill-color
+  : transparent;
+background-clip:
+  text;</code>
+                </div>
+            </article>
+
+            <!-- Input Styles -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Styled Form Inputs</span></h3>
+                <p class="description">Modern input field designs.</p>
+                <div class="code-example-wrapper-css">
+                    <div class="example-box-css form-demo">
+                        <input type="text" class="input-styled" placeholder="Username">
+                        <input type="email" class="input-styled" placeholder="Email">
+                        <input type="password" class="input-styled" placeholder="Password">
+                        <textarea class="input-styled" placeholder="Message" rows="3"></textarea>
+                    </div>
+                    <code class="code-block-css">/* HTML */
+&lt;input type="text"
+  class="input-styled"
+  placeholder="Username"&gt;
+&lt;input type="email"
+  placeholder="Email"&gt;
+&lt;textarea placeholder=
+  "Message"&gt;
+&lt;/textarea&gt;
+
+/* CSS */
+.input-styled {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid
+    #ddd;
+  border-radius: 4px;
+  transition:
+    border 0.3s;
+}
+.input-styled:
+  focus {
+  border-color:
+    #3498db;
+  outline: none;
+}</code>
+                </div>
+            </article>
+
+            <!-- Hover Effects -->
+            <article class="card-css fade-in">
+                <h3><span class="property-name">Hover Effects</span></h3>
+                <p class="description">Interactive hover animations.</p>
+                <div class="example-box-css">
+                    <div class="hover-scale">Hover: Scale</div>
+                    <div class="hover-rotate">Hover: Rotate</div>
+                    <div class="hover-color">Hover: Color</div>
+                    <div class="hover-slide">Hover: Slide</div>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer-css">
+        <div class="footer-content">
+            <p>&copy; 2025 CSS Complete Study Guide | Master CSS Properties & Techniques</p>
+            <p>Learn CSS with Examples and Live Demonstrations</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation
+        document.querySelectorAll('.sidebar-css a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.card-css').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+
+</html>
