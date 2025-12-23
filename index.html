@@ -1,58 +1,199 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CodeRef | Premium HTML & CSS Reference</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeRef Pro | Advanced HTML & CSS Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="app-container">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="logo">
-                <h1>Code<span>Ref</span>.</h1>
-            </div>
-            <nav class="nav-menu">
-                <a href="#" class="nav-item active" data-category="all">
-                    <span class="icon">🏠</span> All
-                </a>
-                <a href="#" class="nav-item" data-category="html">
-                    <span class="icon">🏷️</span> HTML Tags
-                </a>
-                <a href="#" class="nav-item" data-category="css">
-                    <span class="icon">🎨</span> CSS Properties
-                </a>
-                <a href="#" class="nav-item" data-category="layout">
-                    <span class="icon">📐</span> Layouts
-                </a>
-            </nav>
-        </aside>
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="logo">
+        <h1>Code<span>Ref</span> Pro</h1>
+        <p class="logo-subtitle">Learning Platform</p>
+      </div>
 
-        <!-- Main Content Area -->
-        <main class="main-content">
-            <!-- Header with Search -->
-            <header class="top-header">
-                <div class="search-container">
-                    <div class="search-wrapper">
-                        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                        </svg>
-                        <input type="text" id="searchInput" placeholder="Search tags, properties, or keywords..." autocomplete="off">
-                    </div>
-                </div>
-            </header>
+      <!-- Learning Progress -->
+      <div class="progress-panel">
+        <h3>Learning Progress</h3>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressBar"></div>
+        </div>
+        <p class="progress-text"><span id="progressPercent">0</span>% Complete</p>
+      </div>
 
-            <!-- Results Grid -->
-            <div id="contentGrid" class="content-grid">
-                <!-- Dynamic Content Will Be Injected Here -->
+      <nav class="nav-menu">
+        <div class="nav-section">
+          <h4 class="nav-section-title">NAVIGATION</h4>
+          <a href="#" class="nav-item active" data-category="all">
+            <span class="icon">🏠</span> Dashboard
+          </a>
+          <a href="#" class="nav-item" data-category="html">
+            <span class="icon">🏷️</span> HTML Tags
+            <span class="nav-badge">30+</span>
+          </a>
+          <a href="#" class="nav-item" data-category="css">
+            <span class="icon">🎨</span> CSS Properties
+            <span class="nav-badge">40+</span>
+          </a>
+          <a href="#" class="nav-item" data-category="layout">
+            <span class="icon">📐</span> Examples & Layouts
+            <span class="nav-badge">10+</span>
+          </a>
+        </div>
+
+        <div class="nav-section">
+          <h4 class="nav-section-title">LEARNING</h4>
+          <a href="#" class="nav-item" data-category="tutorials">
+            <span class="icon">📚</span> Tutorials
+          </a>
+          <a href="#" class="nav-item" data-category="practice">
+            <span class="icon">✏️</span> Practice
+          </a>
+          <a href="#" class="nav-item" data-category="projects">
+            <span class="icon">🎯</span> Projects
+          </a>
+        </div>
+
+        <div class="nav-section">
+          <h4 class="nav-section-title">TOOLS</h4>
+          <button class="nav-item" id="themeToggle">
+            <span class="icon">🌙</span> Dark Mode
+          </button>
+          <button class="nav-item" id="shortcutsBtn">
+            <span class="icon">⌨️</span> Shortcuts
+          </button>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="version">v2.0 Advanced Edition</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Header with Search and Tools -->
+      <header class="top-header">
+        <div class="header-left">
+          <div class="search-container">
+            <div class="search-wrapper">
+              <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+              <input type="text" id="searchInput" placeholder="Search tags, properties, or keywords..."
+                autocomplete="off">
+              <span class="search-hint">Press <kbd>/</kbd> to focus</span>
             </div>
-        </main>
+          </div>
+        </div>
+        <div class="header-right">
+          <div class="filter-controls">
+            <button class="filter-btn" id="filterBtn">
+              <span>🔽</span> Filter
+            </button>
+            <div class="filter-dropdown" id="filterDropdown">
+              <label><input type="checkbox" class="filter-check" value="html" checked> HTML</label>
+              <label><input type="checkbox" class="filter-check" value="css" checked> CSS</label>
+              <label><input type="checkbox" class="filter-check" value="advanced" checked> Advanced</label>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Statistics Banner -->
+      <div class="stats-banner">
+        <div class="stat-card">
+          <span class="stat-icon">📖</span>
+          <div class="stat-info">
+            <p class="stat-label">Total Items</p>
+            <p class="stat-value" id="totalItems">80+</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">✅</span>
+          <div class="stat-info">
+            <p class="stat-label">Bookmarked</p>
+            <p class="stat-value" id="bookmarkedCount">0</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">⚡</span>
+          <div class="stat-info">
+            <p class="stat-label">Daily Streak</p>
+            <p class="stat-value" id="streakCount">0</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🏆</span>
+          <div class="stat-info">
+            <p class="stat-label">Mastery</p>
+            <p class="stat-value" id="masteryLevel">Beginner</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Grid -->
+      <div id="contentGrid" class="content-grid">
+        <!-- Dynamic Content Will Be Injected Here -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div class="modal" id="shortcutsModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Keyboard Shortcuts</h2>
+        <button class="modal-close" id="closeShortcuts">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="shortcut-group">
+          <h3>Navigation</h3>
+          <div class="shortcut-item">
+            <span class="shortcut-key">/ (slash)</span>
+            <span class="shortcut-desc">Focus search</span>
+          </div>
+          <div class="shortcut-item">
+            <span class="shortcut-key">Ctrl + B</span>
+            <span class="shortcut-desc">Toggle bookmark</span>
+          </div>
+          <div class="shortcut-item">
+            <span class="shortcut-key">Ctrl + C</span>
+            <span class="shortcut-desc">Copy code</span>
+          </div>
+        </div>
+        <div class="shortcut-group">
+          <h3>Learning</h3>
+          <div class="shortcut-item">
+            <span class="shortcut-key">→ / ←</span>
+            <span class="shortcut-desc">Next / Previous item</span>
+          </div>
+          <div class="shortcut-item">
+            <span class="shortcut-key">T</span>
+            <span class="shortcut-desc">Toggle theme</span>
+          </div>
+        </div>
+      </div>
     </div>
+  </div>
 
-    <script src="script.js"></script>
+  <!-- Copy Notification -->
+  <div class="toast" id="copyToast">
+    <span class="toast-icon">✓</span>
+    <span class="toast-text">Code copied to clipboard!</span>
+  </div>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
